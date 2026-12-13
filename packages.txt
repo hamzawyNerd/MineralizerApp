@@ -1,0 +1,5 @@
+# System libraries for the deploy. Streamlit Community Cloud installs these
+# before requirements.txt. opencv-python needs libGL and libglib even in a
+# headless container; without them `import cv2` fails at startup.
+libgl1
+libglib2.0-0

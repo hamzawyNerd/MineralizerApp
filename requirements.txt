@@ -1,0 +1,16 @@
+# Pinned for a free CPU deployment (Streamlit Community Cloud, one vCPU, no GPU).
+#
+# The +cpu wheels matter: plain `torch` from PyPI is a CUDA build that pulls
+# several gigabytes of libraries a CPU host cannot use, and the free tier will
+# run out of memory installing it.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.2.2+cpu
+torchvision==0.17.2+cpu
+
+ultralytics==8.1.30
+numpy==1.26.4
+opencv-python==4.9.0.80
+Pillow==10.2.0
+pandas==2.2.1
+streamlit==1.38.0

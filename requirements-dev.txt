@@ -1,0 +1,7 @@
+# Development and CI only. The demo itself needs requirements.txt.
+# Deliberately excludes torch and ultralytics: the tests cover the measurement
+# maths and the pipeline with a stand-in model, so CI stays under a minute.
+numpy==1.26.4
+opencv-python-headless==4.9.0.80
+pandas==2.2.1
+pytest==8.3.3
